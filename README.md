@@ -5,12 +5,10 @@ This project presents a comprehensive Ecommerce Sales & Order Analysis Dashboard
 
 ---
 
-# The report consists of two interactive dashboard pages:
-
----
+## The report consists of two interactive dashboard pages:
 
 ## 📊Ecommerce Sales & Profit Dashboard
-Page 1 – Ecommerce Order Dashboard
+### Page 1 – Ecommerce Order Dashboard
 - Sales, Profit, Orders & Quantity KPIs
 - Order Status Distribution
 - Monthly Order Trend
@@ -21,7 +19,8 @@ Page 1 – Ecommerce Order Dashboard
 - Country & Year Filters
 
 ---
-Page 2 – Ecommerce Sales & Profit Dashboard
+
+### Page 2 – Ecommerce Sales & Profit Dashboard
 - Monthly Sales Analysis
 - Monthly Profit Analysis
 - Payment Mode Distribution
@@ -45,7 +44,7 @@ Page 2 – Ecommerce Sales & Profit Dashboard
 ---
 
 # 📌 Key Performance Indicators (KPIs)
-KPI	Value
+
 - 💰 Total Sales	$11.37M
 - 💵 Total Profit	$2.22M
 - 📦 Total Quantity Sold	92,420
@@ -55,6 +54,7 @@ KPI	Value
   ---
 
 # 🛍 Order Analysis
+
 - Total Orders
 - Monthly Order Trend
 - Order Status Breakdown
@@ -66,6 +66,7 @@ KPI	Value
   ---
 
 # 💰 Sales & Profit Analysis
+
 - Monthly Sales Trend
 - Monthly Profit Trend
 - Sales by Country
@@ -131,6 +132,7 @@ KPI	Value
 ---
 
 ## 📌 Sales Performance
+
 - Generated $11.37M in total sales.
 - Achieved $2.22M total profit.
 - Processed 30,000 orders.
@@ -139,12 +141,14 @@ KPI	Value
 ---
 
 ## 📌 Customer Insights
+
 - Standard customers contribute the largest customer base.
 - Premium customer segments contribute significantly to overall sales.
 
 ---
 
 ## 📌 Order Insights
+
 - Most orders are successfully delivered.
 - Returned and cancelled orders represent a relatively small share.
 - Monthly orders remain consistent with seasonal fluctuations.
@@ -152,6 +156,7 @@ KPI	Value
 ---
 
 ## 📌 Sales Insights
+
 - Monthly sales remain stable throughout the year.
 - Certain months experience noticeable sales peaks.
 - Regional performance is relatively balanced.
@@ -159,12 +164,14 @@ KPI	Value
 ---
 
 ## 📌 Geographic Insights
+
 - Sales are well distributed across all major countries.
 - Multiple regions contribute consistently to total revenue.
 
 ---
 
 # 🛠 Tools & Technologies
+
 - Power BI
 - Microsoft Excel
 - SQL
@@ -174,6 +181,7 @@ KPI	Value
 ---
 
 # 📂 Dashboard Components
+
 - Visualizations Used
 - KPI Cards
 - Line Charts
@@ -201,6 +209,7 @@ KPI	Value
 ---
 
 # 📈 Future Improvements
+
 - Product Category Analysis
 - Customer Retention Dashboard
 - Shipping Performance Metrics
