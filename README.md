@@ -188,15 +188,15 @@ KPI	Value
 
 # 📌 Dashboard Highlights
 
-✔  Interactive Filters
-✔  Dynamic KPIs
-✔ Monthly Trend Analysis
-✔ Customer Segmentation
-✔ Payment Method Analysis
-✔ Order Status Monitoring
-✔ Regional Performance Tracking
-✔ Country-wise Analysis
-✔ Clean and Professional Dashboard Design
+-  Interactive Filters
+-  Dynamic KPIs
+-  Monthly Trend Analysis
+-  Customer Segmentation
+-  Payment Method Analysis
+-  Order Status Monitoring
+-  Regional Performance Tracking
+-  Country-wise Analysis
+-  Clean and Professional Dashboard Design
 
 ---
 
