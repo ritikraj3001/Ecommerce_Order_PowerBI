@@ -18,6 +18,11 @@ This project presents a comprehensive Ecommerce Sales & Order Analysis Dashboard
 - Seasonal Order Trend
 - Country & Year Filters
 
+
+## 📸 Dashboard Preview
+
+![Ecommerce Order Dashboard](https://github.com/ritikraj3001/Ecommerce_Order_PowerBI/blob/main/Ecommerce%20Orders%20Dashboard.png)
+
 ---
 
 ### Page 2 – Ecommerce Sales & Profit Dashboard
@@ -28,6 +33,10 @@ This project presents a comprehensive Ecommerce Sales & Order Analysis Dashboard
 - Profit by Country
 - Sales by Region
 - Region Filter
+  
+## 📸 Dashboard Preview
+
+![Ecommerce Order Dashboard](https://github.com/ritikraj3001/Ecommerce_Order_PowerBI/blob/main/Ecommerce%20Sales%20%26%20Profit%20Dashboard.png)
 
 ---
 
